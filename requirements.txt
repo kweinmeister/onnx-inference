@@ -1,5 +1,5 @@
 fastapi==0.165.2
-huggingface-hub==2.6.0
+huggingface-hub==2.7.0
 onnx==1.23.2
 onnxruntime==1.32.0
 onnxruntime-genai==0.20.0
